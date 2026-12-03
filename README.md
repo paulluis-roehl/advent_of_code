@@ -23,3 +23,12 @@ day,part 1,part 2
 
 </details>
 
+<details>
+  <summary>Solutions 2027</summary>
+
+```
+day,part 1,part 2
+
+1,100387260,259561484
+```
+</details>
