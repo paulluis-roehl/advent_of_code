@@ -30,5 +30,6 @@ day,part 1,part 2
 day,part 1,part 2
 
 1,100387260,259561484
+2,3798,6313
 ```
 </details>
