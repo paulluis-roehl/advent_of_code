@@ -2,7 +2,7 @@
 Advent of Code puzzles
 
 <details>
-  <summary>Solutions</summary>
+  <summary>Solutions 2026</summary>
 
 ```
 day,part 1,part 2
