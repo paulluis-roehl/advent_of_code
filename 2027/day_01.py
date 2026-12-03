@@ -4,7 +4,7 @@ ids = {}
 lines = []
 
 
-def parse(file, lines):
+def parse(file_name, lines):
     with open(file_name, encoding="utf-8") as file:
         for line in file:
             lines.append(int(line.rstrip("\n")))

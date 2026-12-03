@@ -1,7 +1,7 @@
 file_name = "day_02-input"
 
 
-def parse(file, lines):
+def parse(file_name, lines):
     with open(file_name, encoding="utf-8") as file:
         for line in file:
             lines.append(line.rstrip("\n"))
